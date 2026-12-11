@@ -1,16 +1,19 @@
-# villagerai-updates
-Official VillagerAI releases and automatic update files.
-# How to Download and Install VillagerAI
+# VillagerAI for Windows
+
+**Latest release · v1.9.8** · December 11, 2026
+
+[**Download VillagerAI v1.9.8 for Windows (ZIP, 2.74 MB)**](https://raw.githubusercontent.com/davidicyrus/villagerai-updates/main/VillagerAI-v1.9.8-Windows.zip) · [Update log](./CHANGELOG.md)
+
+Villagers can now hold weddings at village landmarks, grow three crops in stages and use coins after a legal tender vote. Cottages have redesigned interiors, fenced flower beds and clearer entrances.
 
 ## Installation
 
-1. Visit the [official VillagerAI website](https://sites.google.com/srcs.org/villagerai/home).
-2. Open the [GitHub download repository](https://github.com/davidicyrus/villagerai-updates).
-3. Select the latest VillagerAI Windows ZIP file and click **Download raw file**.
-4. Right-click the downloaded ZIP and select **Extract All**.
-5. Open the extracted folder and double-click **Install VillagerAI.vbs**.
-6. Follow the installation instructions.
-7. Launch **VillagerAI Player** from your desktop.
+1. Close VillagerAI and download the Windows ZIP above.
+2. Right-click the ZIP and select **Extract All**. Choose a fresh folder.
+3. In the extracted folder, double-click **Install VillagerAI.cmd** and follow the setup instructions.
+4. Launch **VillagerAI Player** from your desktop.
+
+Install v1.9.8 manually. The signed automatic update channel still lists v1.9.0.
 
 ## Recommended System Specifications
 
