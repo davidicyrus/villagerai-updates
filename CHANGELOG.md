@@ -2,7 +2,7 @@
 
 ## v1.11.0 — Village moments, sound and animated water
 
-**December 12, 2026** · [Download v1.11.0 for Windows](https://github.com/davidicyrus/villagerai-updates/releases/download/v1.11.0/VillagerAI-Windows.zip)
+**December 12, 2026** · [Download v1.11.0 for Windows](https://davidicyrus.github.io/villagerai-updates/VillagerAI-v1.11.0-Windows.zip)
 
 - Weddings, fatal conflicts, memorials, house fires and new law proposals now play as pixel-art scenes once a turn finishes. A stopped turn discards its scenes. The conflict cuts to black before contact and shows the aftermath without gore.
 - A flower arch, lanterns and an aisle mark a wedding venue. Portraits use the villagers’ own hair, clothes, colors and accessories. The dialogue bar highlights the speaker. Proposals and tributes use the words from the event. Other lines are scripted. Dialogue is on screen, with music and sound effects and no voice acting.

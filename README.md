@@ -2,7 +2,7 @@
 
 **Latest release · v1.11.0** · December 12, 2026
 
-[**Download the latest Windows ZIP**](https://github.com/davidicyrus/villagerai-updates/releases/latest/download/VillagerAI-Windows.zip) · [Release notes and checksum](https://github.com/davidicyrus/villagerai-updates/releases/latest) · [Update log](./CHANGELOG.md)
+[**Download the latest Windows ZIP**](https://davidicyrus.github.io/villagerai-updates/VillagerAI-Windows.zip) · [Release notes](https://github.com/davidicyrus/villagerai-updates/releases/latest) · [SHA-256](./SHA256SUMS.txt) · [Update log](./CHANGELOG.md)
 
 Watch weddings, memorials, law proposals, fires and village conflicts with custom portraits, music and sound effects. Try all five scenes in **Scenes & audio**. Listen for the village waking up, raindrops on the water and waves rolling onto the beach.
 
