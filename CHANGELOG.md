@@ -1,5 +1,18 @@
 # VillagerAI update log
 
+## Version 1.0.1 — Saves, weather and villager expressions
+
+**December 12, 2026** · [Download 1.0.1 for Windows](https://davidicyrus.github.io/villagerai-updates/VillagerAI-v1.0.1-Windows.zip)
+
+Windows build 1.11.1. Back up your village using Save file if the game is still open. Close the game, extract the full ZIP to a fresh folder and run Install VillagerAI.cmd. This installs the repaired Player along with the game. An update delivered through the game feed alone cannot replace an old Player.
+
+- Saves now use 192 × 96 bounds for the large map and 48 × 32 for earlier maps. The old disk check could reject valid trees and other map objects. Previously exported village files can be imported into an empty slot. A failed write that left no file cannot be recovered by this update.
+- Under Load Village, choose Delete village and confirm the slot. This clears that village, its rotating backups and its local memory archive. Separately exported files and other slots are kept. Stale windows cannot autosave into a reused slot.
+- Generated villagers and newborns use different hairstyle selections for men and women. Existing appearances stay intact. To change one, select a villager and open More Info · Inventory → Hairstyle while paused. All 28 styles remain available.
+- Weather reports, memories and AI prompts now include Fahrenheit and a description. 55 °F is cool. At 40 °F or below or 90 °F or above, villagers seek safe indoor shelter or take a short break when possible. They still attend to urgent needs and finish deliveries.
+- Both living parents celebrate an actual birth. Relatives, friends and nearby witnesses grieve a loss. Strong feelings last up to four turns and show a cause in the profile. Hunger and tiredness alone no longer cause tears. Side views have a separate mouth and tear.
+- The Player repairs missing or blank legacy settings using its bundled GitHub Pages address and trusted public key. It preserves configured custom feeds. On launch, a newer compatible signed game offers Install update or Play installed version. No network connection is required to open an already installed game after an unavailable check.
+
 ## Version 1.0 — First public release
 
 **December 12, 2026** · [Download 1.0 for Windows](https://davidicyrus.github.io/villagerai-updates/VillagerAI-v1.0-Windows.zip) · [Release page](https://github.com/davidicyrus/villagerai-updates/releases/tag/v1.0)
