@@ -1,19 +1,23 @@
 # VillagerAI for Windows
 
-**Latest release · v1.9.8** · December 11, 2026
+**Latest release · v1.11.0** · December 12, 2026
 
-[**Download VillagerAI v1.9.8 for Windows (ZIP, 2.74 MB)**](https://raw.githubusercontent.com/davidicyrus/villagerai-updates/main/VillagerAI-v1.9.8-Windows.zip) · [Update log](./CHANGELOG.md)
+[**Download the latest Windows ZIP**](https://github.com/davidicyrus/villagerai-updates/releases/latest/download/VillagerAI-Windows.zip) · [Release notes and checksum](https://github.com/davidicyrus/villagerai-updates/releases/latest) · [Update log](./CHANGELOG.md)
 
-Villagers can now hold weddings at village landmarks, grow three crops in stages and use coins after a legal tender vote. Cottages have redesigned interiors, fenced flower beds and clearer entrances.
+Watch weddings, memorials, law proposals, fires and village conflicts with custom portraits, music and sound effects. Try all five scenes in **Scenes & audio**. Listen for the village waking up, raindrops on the water and waves rolling onto the beach.
 
 ## Installation
 
-1. Close VillagerAI and download the Windows ZIP above.
-2. Right-click the ZIP and select **Extract All**. Choose a fresh folder.
-3. In the extracted folder, double-click **Install VillagerAI.cmd** and follow the setup instructions.
+1. Back up your village and close VillagerAI.
+2. Download **VillagerAI-Windows.zip**. Right-click the ZIP and select **Extract All**. Choose a fresh folder.
+3. Inside the extracted folder, double-click **Install VillagerAI.cmd** and follow the setup instructions.
 4. Launch **VillagerAI Player** from your desktop.
 
-Install v1.9.8 manually. The signed automatic update channel still lists v1.9.0.
+## Updates
+
+At startup, the configured Player checks the [signed update feed](https://davidicyrus.github.io/villagerai-updates/manifest.json) on GitHub Pages. It asks before installing a newer compatible game. The Player verifies the publisher’s signature and checks the downloaded ZIP against its signed size and SHA-256.
+
+A new release may be available here before it is signed for automatic delivery. If the Player does not offer the latest game, use the full installer above. The full installer is also required for Player upgrades.
 
 ## Recommended System Specifications
 
