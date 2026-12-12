@@ -2,17 +2,31 @@
 
 ## Version 1.0 — First public release
 
-**December 12, 2026** · [Download 1.0 for Windows](https://davidicyrus.github.io/villagerai-updates/VillagerAI-v1.0-Windows.zip)
+**December 12, 2026** · [Download 1.0 for Windows](https://davidicyrus.github.io/villagerai-updates/VillagerAI-v1.0-Windows.zip) · [Release page](https://github.com/davidicyrus/villagerai-updates/releases/tag/v1.0)
 
-Build a village of independent people with memories, relationships and ambitions. Follow families, construction, farming, trade and elections as the village grows.
+Create a handful of villagers, give them different ambitions and watch what happens when their plans meet. VillagerAI runs their decisions locally through Ollama. The simulation checks each action and keeps track of what actually happened.
 
-**Signed build** · 1.11.0
+### Life in the village
 
-- Weddings, fatal conflicts, memorials, house fires and new law proposals now play as pixel-art scenes once a turn finishes. A stopped turn discards its scenes. The conflict cuts to black before contact and shows the aftermath without gore.
-- A flower arch, lanterns and an aisle mark a wedding venue. Portraits use the villagers’ own hair, clothes, colors and accessories. The dialogue bar highlights the speaker. Proposals and tributes use the words from the event. Other lines are scripted. Dialogue is on screen, with music and sound effects and no voice acting.
-- Open Scenes & audio beside the save controls to try all five scenes with a sample cast, replay up to 12 recent moments from this session or turn off automatic playback. Previews and replays never change the village. Pause, advance, mute or skip during playback. Escape skips the current scene.
-- Each scene has its own original music and effects. Listen for wedding bells, a quieter memorial theme, rustling paper, footsteps and crackling fire. Village activity, work, trade, interface clicks, rain, surf and inland water have their own sounds. Click or press a key to start audio. Adjust the master, music, effects and ambience levels separately.
-- The three lakes, pond, ocean and completed town fountain keep moving while villagers are paused. Watch for shoreline foam, moving reflections and rings where rain hits the water. The graphics settings still control water motion.
+- **People and families.** Villagers remember conversations, build trust, form rivalries and pursue personal goals. Couples can exchange vows at a landmark. Families can welcome and name children, and the community can gather to remember someone who died.
+- **Building and farming.** Watch villagers haul materials and assemble homes in stages. They can furnish their cottages, build bridges and grow carrots, beans and strawberries from seed. Each crop has four visible growth stages.
+- **Trade and money.** Villagers start with no coins or bills. Shopkeepers carry stock to their stands, and customers visit to buy goods. Villagers can barter, vote on legal tender and use sales tax revenue to buy materials for public projects.
+- **Government.** Villagers elect a mayor, propose laws and cast votes over five turns. Click a completed government fortress to see the court, then open **Votes and rules** to follow a proposal.
+- **Personal style.** Choose from 28 hairstyles and 14 clothing styles. Customize colors, patterns, accessories and glasses. Portraits and expressions carry those choices into conversations and scenes.
+
+### Scenes, sound and water
+
+- Weddings, memorials, law proposals, house fires and fatal conflicts play as short pixel-art scenes after a turn finishes. Canceling a turn discards its scenes. The conflict cuts away before contact.
+- A flower arch, lanterns and a carpeted aisle mark the wedding venue. The dialogue bar highlights the speaker’s portrait. Proposals and tributes use words from the event. Other lines are scripted. Dialogue appears on screen without voice acting.
+- Open **Scenes & audio** beside the save controls to preview all five scenes, replay up to 12 recent moments from this session or turn off automatic playback. Replays leave the village unchanged. Pause, advance, mute or press Escape to skip.
+- Listen for wedding bells, rustling paper in court, footsteps, rain and surf. Click or press a key to start audio. Adjust master volume, music, effects and ambience separately.
+- Waves, reflections and rain rings animate across the three lakes, pond and ocean. The completed town fountain keeps flowing while villagers are paused.
+
+### Getting started on Windows
+
+1. Extract the Windows ZIP to a fresh folder, then run **Install VillagerAI.cmd**. Allow time for the local AI model to download if needed.
+2. Open **VillagerAI Player** and choose **New Village**. Five separate save slots keep villages and their rotating backups independent.
+3. At startup, the Player checks GitHub Pages for signed game updates and asks before installing. Public version **1.0** appears as build **1.11.0** in setup and the Player.
 
 ## Development history before public 1.0
 
