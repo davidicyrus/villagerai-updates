@@ -1,8 +1,10 @@
 # VillagerAI for Windows
 
-**Latest release · v1.11.0** · December 12, 2026
+**Version 1.0 · First public release** · December 12, 2026
 
 [**Download the latest Windows ZIP**](https://davidicyrus.github.io/villagerai-updates/VillagerAI-Windows.zip) · [Release notes](https://github.com/davidicyrus/villagerai-updates/releases/latest) · [SHA-256](./SHA256SUMS.txt) · [Update log](./CHANGELOG.md)
+
+Start a village and watch its people choose their own goals, build homes, trade and vote on laws. Each villager makes decisions using a local AI model on your PC.
 
 Watch weddings, memorials, law proposals, fires and village conflicts with custom portraits, music and sound effects. Try all five scenes in **Scenes & audio**. Listen for the village waking up, raindrops on the water and waves rolling onto the beach.
 
@@ -17,7 +19,7 @@ Watch weddings, memorials, law proposals, fires and village conflicts with custo
 
 At startup, the configured Player checks the [signed update feed](https://davidicyrus.github.io/villagerai-updates/manifest.json) on GitHub Pages. It asks before installing a newer compatible game. The Player verifies the publisher’s signature and checks the downloaded ZIP against its signed size and SHA-256.
 
-A new release may be available here before it is signed for automatic delivery. If the Player does not offer the latest game, use the full installer above. The full installer is also required for Player upgrades.
+Public version **1.0** uses signed build **1.11.0**. The installer and the Player both use that build number. Player upgrades use the full installer.
 
 ## Recommended System Specifications
 

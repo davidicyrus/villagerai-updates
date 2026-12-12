@@ -1,8 +1,12 @@
 # VillagerAI update log
 
-## v1.11.0 — Village moments, sound and animated water
+## Version 1.0 — First public release
 
-**December 12, 2026** · [Download v1.11.0 for Windows](https://davidicyrus.github.io/villagerai-updates/VillagerAI-v1.11.0-Windows.zip)
+**December 12, 2026** · [Download 1.0 for Windows](https://davidicyrus.github.io/villagerai-updates/VillagerAI-v1.0-Windows.zip)
+
+Build a village of independent people with memories, relationships and ambitions. Follow families, construction, farming, trade and elections as the village grows.
+
+**Signed build** · 1.11.0
 
 - Weddings, fatal conflicts, memorials, house fires and new law proposals now play as pixel-art scenes once a turn finishes. A stopped turn discards its scenes. The conflict cuts to black before contact and shows the aftermath without gore.
 - A flower arch, lanterns and an aisle mark a wedding venue. Portraits use the villagers’ own hair, clothes, colors and accessories. The dialogue bar highlights the speaker. Proposals and tributes use the words from the event. Other lines are scripted. Dialogue is on screen, with music and sound effects and no voice acting.
@@ -10,7 +14,11 @@
 - Each scene has its own original music and effects. Listen for wedding bells, a quieter memorial theme, rustling paper, footsteps and crackling fire. Village activity, work, trade, interface clicks, rain, surf and inland water have their own sounds. Click or press a key to start audio. Adjust the master, music, effects and ambience levels separately.
 - The three lakes, pond, ocean and completed town fountain keep moving while villagers are paused. Watch for shoreline foam, moving reflections and rings where rain hits the water. The graphics settings still control water motion.
 
-## v1.10.1 — The village court and classic pixel art
+## Development history before public 1.0
+
+Earlier builds used internal version numbers.
+
+### v1.10.1 — The village court and classic pixel art
 
 - Click a completed government fortress to enter the court. The mayor sits on a raised dais under a brass scales crest. Stained glass, law books, gold-edged banners and carved oak desks frame the central aisle.
 - A ballot box appears during elections and open votes. The court toolbar shows attendance. Use Previous seats and Next seats to see larger gatherings, then click the bottom doorway or Exit court to return to the map.
@@ -19,7 +27,7 @@
 - Rotate the character or choose Outfit detail to inspect 14 clothing cuts. Look for the apron’s front pocket and rear ties, plaid checks, layered skirts and a festival coat with separate tails.
 - Grass, trees and bushes use distinct pixel clusters. Zoom keeps the map’s proportions and enlarges the same artwork. Name labels leave more space for buns and other tall styles.
 
-## v1.10.0 — Outfits, expressions and a village treasury
+### v1.10.0 — Outfits, expressions and a village treasury
 
 - Select Add → Customize to set accent and trim colours. Compare 14 outfit styles on shirts or dresses and rotate the preview. The new styles include overalls, a cape and a festival coat.
 - Villagers smile, blush, frown, grieve and sleep. Each face follows the animated head. The small map uses simpler features, with finer details in portraits and larger views.
@@ -29,7 +37,7 @@
 - Sales tax starts at zero. Villagers can approve, change or repeal it in a five-turn vote. The treasury buys delivered wood and stone for roads, bridges, the town square and the government fortress. See Market for balances, totals and recent transactions.
 - High sociopathy, maliciousness and evil settings can escalate adult feuds into house fires or fatal conflicts. These fictional events have consequences for moods, civic records and the village cemetery.
 
-## v1.9.8 · Village laws, weddings and cottage gardens
+### v1.9.8 · Village laws, weddings and cottage gardens
 
 **December 11, 2026** · [Download v1.9.8 for Windows](https://raw.githubusercontent.com/davidicyrus/villagerai-updates/main/VillagerAI-v1.9.8-Windows.zip)
 
@@ -45,7 +53,7 @@
 
 - **Village commerce.** The village can vote on the rules for a new permanent market venue alongside existing refreshment stands.
 
-### Installing v1.9.8
+#### Installing v1.9.8
 
 This is a manual update. Close VillagerAI, extract the entire ZIP to a fresh folder, then open **Install VillagerAI.cmd**. Launch **VillagerAI Player** from the desktop after setup finishes. This version includes the v1.9.7 setup fix for the “path is not of a legal form” error.
 

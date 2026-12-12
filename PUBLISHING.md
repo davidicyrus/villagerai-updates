@@ -2,6 +2,8 @@
 
 Keep the Google Sites button on [VillagerAI-Windows.zip](https://davidicyrus.github.io/villagerai-updates/VillagerAI-Windows.zip). Use [Latest release](https://github.com/davidicyrus/villagerai-updates/releases/latest) for the notes.
 
+Public version **1.0** is signed build **1.11.0**. Use public versions for tags, download labels, release titles and player-facing text. Keep the signed build number increasing independently for the updater. The current two versioned downloads contain identical bytes.
+
 1. Test the build and scan for personal data, keys and local saves. Keep signing tools and private keys on the publisher’s PC.
 2. Add the versioned Windows ZIP at the repository root and copy the same file to `VillagerAI-Windows.zip`. Keep old versioned files unchanged. Update SHA256SUMS.txt, README.md and CHANGELOG.md. Publish those files together on main.
 3. Wait for Pages. Download both ZIPs over HTTPS and confirm the SHA-256 matches the tested build. Create a GitHub Release with the versioned Pages link at the top. Mark the release as latest.
