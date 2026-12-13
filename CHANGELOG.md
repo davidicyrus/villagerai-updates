@@ -1,5 +1,35 @@
 # VillagerAI update log
 
+## Version 1.0.4 — Saved village startup fix
+
+**December 13, 2026** · [**Download VillagerAI 1.0.4 for Windows**](https://davidicyrus.github.io/villagerai-updates/VillagerAI-v1.0.4-Windows.zip)
+
+This update fixes the `CURRENCIES` and `MINT` errors that could prevent a village from opening. The game now loads the currency definitions before it checks the treasury, wallet balances, contracts and laws in a saved village.
+
+**Keep your existing village.** Launch VillagerAI Player and choose **Install update** when it offers build **1.11.4**. To install manually, close the game, extract the Windows ZIP to a fresh folder and run **Install VillagerAI.cmd**. Choose **Continue** or select your original slot under **Load Village**. You can keep your current saves and backups without editing them.
+
+### Also included from 1.0.3
+
+#### Calendar and celebrations
+
+- A year lasts **100 turns**. Mayors serve **50 turns**. Elections and proposal votes still run over five turns.
+- Birthday parties can include up to five guests. Close relatives and friends have priority. Generous guests who are nearby and have something to share can give a real item from their inventory. Replays never award another gift.
+- Fortress weddings take place inside the council chamber. Outdoor weddings use the chosen landmark and the surrounding terrain as it looked at the ceremony.
+- Villagers get periodic journal prompts about a recent event and a personal goal. Spiteful villagers can spread a false rumor about a rival in front of a witness. A friend who challenges it can damage the speaker’s reputation.
+
+#### Rallies, associations and ballots
+
+- At a rally, the speaker chooses an issue and one listener answers. Each gets one dialogue slide. Other listeners weigh what they heard. The net reaction can move reputation by up to four points. Villagers remember speeches and may reconsider an uncast election ballot.
+- A villager can name and found a guild or cult, invite members and hold discussions. The founding has its own announcement. Look in the civic panel for membership and recent discussions.
+- Ballots reflect the voter’s work, resources, relationships and preferences. Expand **Ballots** to read individual yes and no votes and reasons. A tie fails under the normal majority rule.
+- Villagers can propose an extension of 25 turns, repeal a law, adjust a scheduled requirement or restriction, or petition for an arrest. New timed windows last at least three in-game hours. A temporary scheduled rule lasts at least 24 turns from passage.
+
+#### The government fortress
+
+- New frontier sites aim for a 16 × 12 tile fortress, using smaller footprints where space is limited. Existing buildings stay in place. Once the fortress opens, speakers and proposers gather there by default.
+- The mayor holds office from **11 AM until 3 PM**. Use **Message the Village** at any hour when the village has a mayor and a finished fortress. A messenger starts on the eastern edge. If there is no route, a relay gets the letter to the entrance. The messenger waits for office hours.
+- The mayor can swear in a warden and a police officer. Click the barred annex on the right of the fortress to see staff, occupied cells and release dates. An arrest needs a recorded offense, village approval and both posts filled. Detention lasts eight turns.
+
 ## Version 1.0.2 — Family homes, birthdays and public life
 
 **December 13, 2026** · [**Download VillagerAI 1.0.2 for Windows**](https://davidicyrus.github.io/villagerai-updates/VillagerAI-v1.0.2-Windows.zip)
