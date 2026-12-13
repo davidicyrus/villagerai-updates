@@ -1,12 +1,12 @@
 # VillagerAI for Windows
 
-**Version 1.0.1 · Saves, weather and villager expressions** · December 12, 2026
+**Version 1.0.2 · Family homes, birthdays and public life** · December 13, 2026
 
 [**Download the latest Windows ZIP**](https://davidicyrus.github.io/villagerai-updates/VillagerAI-Windows.zip) · [Release notes](https://github.com/davidicyrus/villagerai-updates/releases/latest) · [SHA-256](./SHA256SUMS.txt) · [Update log](./CHANGELOG.md)
 
 Start a village and watch its people choose their own goals, build homes, trade and vote on laws. Each villager makes decisions using a local AI model on your PC.
 
-**What changed in 1.0.1** · Large villages save correctly when trees extend beyond the original map. Delete a village from **Load Village**, adjust a saved hairstyle and see what caused a villager’s mood. Villagers recognize cool days and seek shelter in extreme temperatures.
+**What changed in 1.0.2** · Villagers pick up unfinished work after interruptions, share homes with family and celebrate birthdays. Open **Calendar** for birthdays, voting dates and estimated construction times. Campaign speeches and family ties influence elections. The fortress takes as few as five deliveries. This release also adds more varied biographies, Trade Stands and two dreadlock styles.
 
 **Upgrading from 1.0?** If the Player says no update website is configured, install the full ZIP once to repair the launcher. If the game is still open after a failed save, use **Save file** before closing it.
 
@@ -21,9 +21,9 @@ Start a village and watch its people choose their own goals, build homes, trade 
 
 At startup, the configured Player checks the [signed update feed](https://davidicyrus.github.io/villagerai-updates/manifest.json) on GitHub Pages. It asks before installing a newer compatible game. The Player verifies the publisher’s signature and checks the downloaded ZIP against its signed size and SHA-256.
 
-The [signed release manifest](./manifest.json) for **VillagerAI 1.0.1** uses game build **1.11.1**. If you have 1.0, the Player may show this build number in the update prompt. Choose **Install update** to get the game files or **Play installed version** to wait until a later launch. Once you have build 1.11.1, the same update will no longer appear.
+VillagerAI **1.0.2** appears as build **1.11.2** in the update prompt. Choose **Install update** to get the game files or **Play installed version** to wait until a later launch.
 
-The automatic update changes only the game files. If your launcher reports that no update website is configured, download the [full Windows ZIP](https://davidicyrus.github.io/villagerai-updates/VillagerAI-v1.0.1-Windows.zip) and follow the installation steps above to repair the Player.
+The automatic update changes only game files. For the new fortress icon or to repair a Player that reports no update website, download the [full Windows ZIP](https://davidicyrus.github.io/villagerai-updates/VillagerAI-v1.0.2-Windows.zip) and follow the installation steps above.
 
 ## Recommended System Specifications
 

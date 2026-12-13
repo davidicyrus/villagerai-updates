@@ -1,5 +1,32 @@
 # VillagerAI update log
 
+## Version 1.0.2 — Family homes, birthdays and public life
+
+**December 13, 2026** · [**Download VillagerAI 1.0.2 for Windows**](https://davidicyrus.github.io/villagerai-updates/VillagerAI-v1.0.2-Windows.zip)
+
+Windows build 1.11.2. To update through a configured Player, launch it and choose **Install update** when it offers build 1.11.2. Choose **Play installed version** to stay on your current build. For a fresh installation or to get the new Player icon, close the game, extract the full Windows ZIP into a fresh folder and run Install VillagerAI.cmd. Back up a favorite village with Save file before upgrading.
+
+### Family life and the calendar
+
+- Married couples share a home. Children live with their parents until they turn 18. Two owners who marry keep their buildings and belongings. Families can work on the same home, return there at night and use separate beds.
+- Open **Calendar** above the map. Each year has 50 turns. Select a date to see birthdays and the opening and closing dates of mayoral elections and proposal votes. Use the arrows to change years and Today to jump back.
+- Houses, Trade Stands, bridges, squares and the fortress have estimated completion windows. The estimates change with remaining materials, work shifts and available helpers. A delay in delivery can push a finish back.
+- Birthdays have their own dates, memories, celebrations and cutscenes with music. Children born together share a birthday. A home’s fireplace flickers with animation enabled.
+
+### Civic life
+
+- Candidates can hold rallies, give public speeches and speak at council meetings. Attendees form opinions based on what they hear, their values and their relationship with the speaker. Their response can sway an uncast ballot for up to 25 turns. Look for the audience’s response in the civic history.
+- Spouses get the strongest preference in mayoral elections. Close family and trusted friends get smaller advantages. Deep distrust or resentment can erode that loyalty. Votes already cast stand.
+- Villagers settle in for ten turns before proposing rules. Their interests can lead to proposals about work hours, public duties, voting, barter or currency. Voters can disagree, and the village waits before reopening a recent vote.
+- The fortress now requires 16 wood and 24 stone. Volunteers can carry up to eight units per trip. Five full loads can finish it, down from twenty. Earlier deliveries count toward the new requirements. Grass inside the walls matches the surrounding terrain.
+
+### Villagers and work
+
+- A pending job takes priority over an unrelated chat or a new pastime. Villagers remember their job while walking, gathering supplies, voting or taking shelter. The profile and local AI keep track of the next step. A written intention alone cannot complete a task.
+- New villagers draw from larger name lists and 18 backgrounds with playable goals. The appearance editor includes loose and tied dreadlocks.
+- All six market designs are labeled **Trade Stand**. Owners prefer less common designs where terrain and supplies permit. Coastal designs still need a shoreline.
+- The Windows installer and shortcuts use a new fortress icon sized for different displays. The game updater changes only game files, so existing shortcuts need a full installation for this artwork.
+
 ## Version 1.0.1 — Saves, weather and villager expressions
 
 **December 12, 2026** · [Download 1.0.1 for Windows](https://davidicyrus.github.io/villagerai-updates/VillagerAI-v1.0.1-Windows.zip)

@@ -1,4 +1,5 @@
-673fd03ea1aaf9e571a6f81e0e0868ef16034202779bba0aab7e8776b2b61fee  VillagerAI-Windows.zip
+5fa1694d28a6f17267c266f788380bf6d58611def698463f2c4411d5207fb5e6  VillagerAI-Windows.zip
+5fa1694d28a6f17267c266f788380bf6d58611def698463f2c4411d5207fb5e6  VillagerAI-v1.0.2-Windows.zip
 673fd03ea1aaf9e571a6f81e0e0868ef16034202779bba0aab7e8776b2b61fee  VillagerAI-v1.0.1-Windows.zip
 df2cce8f42ea83c45c8458fe14902ea86f7c3eb5b52a9be72aa97344543bd7dd  VillagerAI-v1.0-Windows.zip
 df2cce8f42ea83c45c8458fe14902ea86f7c3eb5b52a9be72aa97344543bd7dd  VillagerAI-v1.11.0-Windows.zip
