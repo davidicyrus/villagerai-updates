@@ -21,7 +21,9 @@ Start a village and watch its people choose their own goals, build homes, trade 
 
 At startup, the configured Player checks the [signed update feed](https://davidicyrus.github.io/villagerai-updates/manifest.json) on GitHub Pages. It asks before installing a newer compatible game. The Player verifies the publisher’s signature and checks the downloaded ZIP against its signed size and SHA-256.
 
-Version **1.0.1** uses game build **1.11.1**. The public download can precede the signed game update. Player repairs require the full installer.
+The [signed release manifest](./manifest.json) for **VillagerAI 1.0.1** uses game build **1.11.1**. If you have 1.0, the Player may show this build number in the update prompt. Choose **Install update** to get the game files or **Play installed version** to wait until a later launch. Once you have build 1.11.1, the same update will no longer appear.
+
+The automatic update changes only the game files. If your launcher reports that no update website is configured, download the [full Windows ZIP](https://davidicyrus.github.io/villagerai-updates/VillagerAI-v1.0.1-Windows.zip) and follow the installation steps above to repair the Player.
 
 ## Recommended System Specifications
 
