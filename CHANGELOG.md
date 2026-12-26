@@ -1,5 +1,34 @@
 # VillagerAI update log
 
+## Version 1.0.6 — Voices at the rally
+
+[**Download VillagerAI 1.0.6 for Windows**](https://davidicyrus.github.io/villagerai-updates/VillagerAI-v1.0.6-Windows.zip) · Windows build 1.11.6
+
+### Votes and reasons
+
+- Sponsors vote **yes** on their own proposals when their voting day arrives. The five-turn schedule remains in place. Existing ballots stay as cast, including votes in a saved game.
+- Other villagers weigh their own beliefs, goals, occupations and household needs. A miner can oppose a restriction on working hours. A villager saving up for a house can object to a public work shift. The character creator’s evil, maliciousness and sociopathy sliders no longer indirectly set civic preferences.
+- Open **Constitution, laws & public life** and expand **Ballots** under a proposal to see individual choices and reasons.
+- In elections, a recent history of agreement or disagreement can help a voter choose between candidates. Family ties, trust, speeches and reputation still matter.
+
+### Rallies and meetings
+
+- Listeners can welcome an idea, raise a specific objection or ask a practical question. A debate on quiet hours might prompt someone to ask what happens when a roof needs urgent repairs.
+- Speakers rotate among available respondents. The village remembers recent replies across saves and avoids repeating them. A local model can phrase each response. If the model is unavailable, repetitive or contradicts a firm position, the game uses an issue-specific reply.
+- A speech about an open proposal takes the listener’s own position into account, including a vote already cast. Reactions can change the speaker’s reputation. A rally cannot cast or change a ballot.
+- Each rally still has at most two speaking slides. The public record includes the reply.
+
+### Also included from 1.0.5
+
+- Babies grow from half height to adult size at 18. Hair begins to turn gray between 36 and 44.
+- **Social** now includes reputation and gossip. Neighbors can pass along news of a cult founding or comment on habits they have seen repeatedly.
+
+### Audio and installation
+
+Audio contains sound controls and an automatic event toggle. There are no cutscene previews or replays. This package includes the growth, graying hair, Social and gossip changes in 1.0.5.
+
+Close VillagerAI, extract **VillagerAI-v1.0.6-Windows.zip** into a new folder and run **Install VillagerAI.cmd**. Open **VillagerAI Player** and choose **Continue** or **Load Village**. You can upgrade directly from 1.0.4.
+
 ## Version 1.0.4 — Saved village startup fix
 
 **December 13, 2026** · [**Download VillagerAI 1.0.4 for Windows**](https://davidicyrus.github.io/villagerai-updates/VillagerAI-v1.0.4-Windows.zip)
